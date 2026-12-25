@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Parth Yadav | Data Analyst & Junior Data Scientist</title>
+    <meta
+      name="description"
+      content="Portfolio of Parth Yadav, a Data Analyst and Junior Data Scientist skilled in Python, SQL, Power BI and machine learning."
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="progress" id="bar"></div>
+
+    <header class="nav">
+      <a href="#home" class="logo">PY<span>.</span></a>
+      <button class="burger" aria-label="Menu" aria-expanded="false">☰</button>
+      <nav id="menu" aria-label="Main">
+        <a href="#about">About</a><a href="#skills">Skills</a
+        ><a href="#experience">Experience</a><a href="#projects">Projects</a
+        ><a href="#demo">Demo</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero wrap">
+        <div class="hero-text">
+          <p class="tag-line">
+            <i></i> Open to Data Analyst / Junior Data Scientist roles
+          </p>
+          <h1>Hi, I’m <span class="grad">Parth Yadav</span></h1>
+          <p class="role">
+            I turn raw data into <span id="typed" class="grad"></span
+            ><b class="caret">|</b>
+          </p>
+          <p class="lead">
+            BCA graduate with a Data Science certification. I clean, explore and
+            model real business data, then present the story through dashboards
+            and clear insights.
+          </p>
+          <div class="actions">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn ghost">Get in Touch</a>
+          </div>
+          <div class="facts">
+            <div>
+              <strong data-to="2">0</strong><span>End-to-end projects</span>
+            </div>
+            <div><strong data-to="2">0</strong><span>Internships</span></div>
+            <div><strong data-to="3">0</strong><span>Databases used</span></div>
+          </div>
+        </div>
+        <div class="code tilt" aria-label="Sample Python code">
+          <div class="dots"><i></i><i></i><i></i><em>churn_model.py</em></div>
+          <pre><code><b>import</b> pandas <b>as</b> pd
+<b>from</b> sklearn.ensemble <b>import</b> RandomForestClassifier
+
+df = pd.read_sql(query, conn)
+df = clean(df).pipe(engineer_features)
+
+X_train, X_test, y_train, y_test = split(df)
+model = RandomForestClassifier().fit(X_train, y_train)
+
+<i># evaluate: accuracy, precision, recall,</i>
+<i># F1-score and ROC-AUC</i>
+report(model, X_test, y_test)</code></pre>
+        </div>
+      </section>
+
+      <section id="about" class="wrap reveal">
+        <p class="eyebrow">01 · About me</p>
+        <h2>Data-driven, <span class="grad">business-minded</span></h2>
+        <div class="about">
+          <figure class="avatar tilt">
+            <span class="init">PY</span>
+            <img
+              src="./IMG_2830.PNG"
+              alt="Portrait of Parth Yadav"
+              width="400"
+              height="500"
+            />
+          </figure>
+          <div>
+            <p>
+              Results-driven Data Analyst and Junior Data Scientist with a BCA
+              (2024) and a Data Science certification. Proficient in Python,
+              SQL, Power BI and Excel, with hands-on experience in data
+              cleaning, EDA, feature engineering, predictive modeling and data
+              visualization on real-world business datasets.
+            </p>
+            <p class="note">
+              I delivered end-to-end customer churn prediction and RFM
+              segmentation projects that turn raw data into actionable insights,
+              dashboards and retention strategies. I’m seeking a role where I
+              can support data-driven decision making.
+            </p>
+            <div class="actions">
+              <a class="btn" href="./Parth Yadav Resume.pdf" download
+                >⬇ Download Resume</a
+              >
+              <a class="btn ghost" href="#contact">Contact Me</a>
+            </div>
+            <div class="chips small">
+              <span>Analytical Thinking</span><span>Problem-Solving</span
+              ><span>Strong Communication</span><span>Data Storytelling</span
+              ><span>Teamwork</span><span>Attention to Detail</span
+              ><span>Critical Thinking</span><span>Creative Thinking</span
+              ><span>Fast Learner</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pipeline" class="wrap reveal">
+        <p class="eyebrow">My workflow</p>
+        <h2>From raw data to <span class="grad">decisions</span></h2>
+        <ol class="steps">
+          <li><b>01</b>Extract<small>SQL queries</small></li>
+          <li><b>02</b>Clean<small>Pandas, NumPy</small></li>
+          <li><b>03</b>Explore<small>EDA, statistics</small></li>
+          <li><b>04</b>Engineer<small>Features</small></li>
+          <li><b>05</b>Model<small>Scikit-learn</small></li>
+          <li><b>06</b>Visualize<small>Power BI, Plotly</small></li>
+        </ol>
+      </section>
+
+      <section id="skills" class="wrap reveal">
+        <p class="eyebrow">02 · Skills</p>
+        <h2>Technical <span class="grad">toolkit</span></h2>
+        <div class="tabs" role="tablist">
+          <button class="on" data-tab="t1" role="tab">
+            Programming &amp; SQL
+          </button>
+          <button data-tab="t2" role="tab">Analysis &amp; Visualization</button>
+          <button data-tab="t3" role="tab">Machine Learning</button>
+          <button data-tab="t4" role="tab">BI &amp; Business</button>
+        </div>
+        <div class="panel on" id="t1">
+          <div class="chips">
+            <span>Python</span><span>SQL</span><span>MySQL</span
+            ><span>PostgreSQL</span><span>SQLite3</span><span>pgAdmin</span
+            ><span>Jupyter Notebook</span><span>VS Code</span><span>Git</span>
+          </div>
+          <p class="note">
+            Writing queries to extract, filter, join and aggregate data;
+            calculating customer-level metrics such as RFM scores.
+          </p>
+        </div>
+        <div class="panel" id="t2">
+          <div class="chips">
+            <span>Pandas</span><span>NumPy</span><span>Matplotlib</span
+            ><span>Seaborn</span><span>Plotly</span><span>Data Cleaning</span
+            ><span>Data Wrangling</span><span>EDA</span
+            ><span>Statistical Analysis</span><span>KPI Reporting</span>
+          </div>
+          <p class="note">
+            Cleaning, preprocessing and exploring data, then visualizing it
+            clearly.
+          </p>
+        </div>
+        <div class="panel" id="t3">
+          <div class="chips">
+            <span>Scikit-learn</span><span>Supervised Learning</span
+            ><span>Logistic Regression</span><span>Random Forest</span
+            ><span>Classification</span><span>Feature Engineering</span
+            ><span>Predictive Modeling</span><span>AI Fundamentals</span>
+          </div>
+          <p class="note">
+            Model evaluation with Accuracy, Precision, Recall, F1-Score and
+            ROC-AUC.
+          </p>
+        </div>
+        <div class="panel" id="t4">
+          <div class="chips">
+            <span>Power BI</span><span>Microsoft Excel</span
+            ><span>Dashboards</span><span>Data Storytelling</span
+            ><span>Customer Segmentation</span><span>RFM Analysis</span
+            ><span>Churn Analysis</span><span>Customer Retention</span
+            ><span>Predictive Analytics</span>
+          </div>
+          <p class="note">
+            Turning analysis into reports and decisions a business can act on.
+          </p>
+        </div>
+      </section>
+
+      <section id="experience" class="wrap reveal">
+        <p class="eyebrow">03 · Experience</p>
+        <h2>Hands-on <span class="grad">experience</span></h2>
+        <div class="timeline">
+          <article class="card spot">
+            <span class="when">April 2026 – December 2026</span>
+            <h3>Data Science Intern</h3>
+            <p class="org">Technoglobe, Udaipur</p>
+            <ul>
+              <li>
+                Analyzed real-world business datasets using Python, SQL, Pandas
+                and NumPy to uncover trends and actionable insights.
+              </li>
+              <li>
+                Performed data cleaning, EDA and feature engineering; created
+                visualizations with Matplotlib and Seaborn.
+              </li>
+              <li>
+                Built and evaluated machine learning classification models using
+                Scikit-learn.
+              </li>
+            </ul>
+          </article>
+          <article class="card spot">
+            <span class="when">1 Month</span>
+            <h3>iOS Application Development Intern</h3>
+            <p class="org">Marvick Pvt. Ltd.</p>
+            <ul>
+              <li>
+                Assisted in iOS application development using Swift and Xcode as
+                part of an Agile team.
+              </li>
+              <li>
+                Performed debugging and testing to improve application quality.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="wrap reveal">
+        <p class="eyebrow">04 · Projects</p>
+        <h2>Selected <span class="grad">projects</span></h2>
+        <div class="grid2">
+          <article class="card spot proj">
+            <button
+              class="shot"
+              data-src="assets/dashboard-churn.png"
+              aria-label="Enlarge Customer churn Power BI dashboard"
+            >
+              <img
+                src="./Customer_Churn_Dashboard_page-0001.jpg"
+                alt="Customer churn Power BI dashboard"
+                loading="lazy"
+              /><span class="ph"><b>▥</b>assets/dashboard-churn.png</span>
+            </button>
+            <div class="pbody">
+              <h3>Customer Churn Prediction</h3>
+              <ul>
+                <li>
+                  Data cleaning, EDA and feature engineering to find the key
+                  drivers of customer churn.
+                </li>
+                <li>
+                  Built and compared Logistic Regression and Random Forest
+                  models, evaluated with Accuracy, Precision, Recall, F1-Score
+                  and ROC-AUC.
+                </li>
+                <li>
+                  Identified at-risk customers and presented actionable insights
+                  for retention strategies.
+                </li>
+              </ul>
+              <div class="chips small">
+                <span>Python</span><span>Pandas</span><span>NumPy</span
+                ><span>Scikit-learn</span><span>Matplotlib</span
+                ><span>MySQL</span><span>Power BI</span>
+              </div>
+              <div class="pbtns">
+                <a
+                  class="btn small"
+                  href="https://github.com/Par-cmd/Customer_Churn-Prediction-project"
+                  target="_blank"
+                  rel="noopener"
+                  >⌥ Visit GitHub Repo</a
+                >
+                <button
+                  class="btn ghost small pdfbtn"
+                  data-pdf="./Customer_Churn_Dashboard.pdf"
+                  data-title="Customer Churn Prediction"
+                >
+                  📄 View PDF
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="card spot proj">
+            <button
+              class="shot"
+              data-src="assets/dashboard-rfm.png"
+              aria-label="Enlarge Customer RFM segmentation Power BI dashboard"
+            >
+              <img
+                src="./Retail_Sales_Dashboard_page-0001 (1).jpg"
+                alt="Customer RFM segmentation Power BI dashboard"
+                loading="lazy"
+              /><span class="ph"><b>▥</b>assets/dashboard-rfm.png</span>
+            </button>
+            <div class="pbody">
+              <h3>Customer RFM Analysis &amp; Segmentation</h3>
+              <ul>
+                <li>
+                  Cleaned retail transaction data with Pandas and NumPy, and
+                  wrote MySQL queries to calculate RFM scores.
+                </li>
+                <li>
+                  Applied machine learning techniques to analyze customer
+                  segments and buying patterns.
+                </li>
+                <li>
+                  Built Power BI dashboards and Matplotlib visuals highlighting
+                  high-value customers and purchasing trends.
+                </li>
+              </ul>
+              <div class="chips small">
+                <span>Python</span><span>SQL (MySQL)</span><span>Pandas</span
+                ><span>Scikit-learn</span><span>Matplotlib</span
+                ><span>Power BI</span>
+              </div>
+              <div class="pbtns">
+                <a
+                  class="btn small"
+                  href="https://github.com/Par-cmd/RFM-Analysis-Project"
+                  target="_blank"
+                  rel="noopener"
+                  >⌥ Visit GitHub Repo</a
+                >
+                <button
+                  class="btn ghost small pdfbtn"
+                  data-pdf="Retail_Sales_Dashboard.pdf"
+                  data-title="Customer RFM Analysis &amp; Segmentation"
+                >
+                  📄 View PDF
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="demo" class="wrap reveal">
+        <p class="eyebrow">05 · Project demo</p>
+        <h2>Watch it <span class="grad">in action</span></h2>
+        <div class="demo">
+          <div class="video tilt">
+            <div class="ph" id="vph">
+              <span>▶</span>
+              <p>Add your video: <code>assets/project-demo.mp4</code></p>
+            </div>
+            <video
+              id="vid"
+              controls
+              preload="metadata"
+              poster="assets/video-poster.jpg"
+            >
+              <source src="./VIDEO.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div>
+            <h3>Customer Churn Prediction walkthrough</h3>
+            <p class="note">
+              A walkthrough of the project from raw data to insight: how the
+              data was cleaned, which features drive churn, how the two models
+              compared, and which customers are at risk.
+            </p>
+            <div class="chips small">
+              <span>Python</span><span>Scikit-learn</span><span>Power BI</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="wrap reveal">
+        <p class="eyebrow">06 · Education</p>
+        <h2>Academic <span class="grad">background</span></h2>
+        <article class="card spot">
+          <span class="when">2021 – 2024</span>
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p class="org">Mohanlal Sukhadia University</p>
+          <p class="note">
+            Programming, DBMS, data structures, software engineering and web
+            technologies, applied through Python, SQL and machine learning
+            projects. Followed by a Data Science certification.
+          </p>
+        </article>
+      </section>
+
+      <section id="contact" class="wrap reveal">
+        <div class="cta card">
+          <p class="eyebrow">07 · Contact</p>
+          <h2>Let’s work with <span class="grad">data</span> together</h2>
+          <p class="note">
+            Looking for a Data Analyst or Junior Data Scientist role. I’d love
+            to hear from you.
+          </p>
+          <div class="actions">
+            <a class="btn" href="mailto:parthyadav19022003@gmail.com"
+              >Email Me</a
+            >
+            <a class="btn ghost" href="tel:+919116921343">Call Me</a>
+            <a
+              class="btn ghost"
+              href="https://www.linkedin.com/in/parth-yadav-44b76b425/"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+          </div>
+          <p class="note">
+            parthyadav19022003@gmail.com · +91 9116921343 · Udaipur, Rajasthan,
+            India
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Parth Yadav · Data Analyst &amp; Junior Data Scientist</p>
+    </footer>
+    <div
+      class="pdfmodal"
+      id="pm"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="pmt"
+    >
+      <div class="pdfbox">
+        <div class="pdfbar">
+          <strong id="pmt"></strong
+          ><span
+            ><a id="pmo" class="btn ghost small" target="_blank" rel="noopener"
+              >Open in new tab</a
+            >
+            <a id="pmd" class="btn ghost small" download>Download</a>
+            <button id="pmc" class="btn small" aria-label="Close viewer">
+              ✕ Close
+            </button></span
+          >
+        </div>
+        <iframe id="pmf" title="Project PDF viewer"></iframe>
+        <p class="pdfnote">
+          If the PDF doesn’t appear, add the file to the
+          <code>assets</code> folder with the exact name shown in the address,
+          or use “Open in new tab”.
+        </p>
+      </div>
+    </div>
+    <div class="lightbox" id="lb" hidden>
+      <button aria-label="Close">✕</button><img alt="" />
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
